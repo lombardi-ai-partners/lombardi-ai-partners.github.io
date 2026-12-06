@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn to Build with AI · Joe Lucarelli</title>
+<meta name="description" content="12 self-paced AI bootcamps by Andrew Lombardi, Director of AI at a Texas manufacturer. $500 each, no experience needed. Presented by Joe Lucarelli, independent affiliate.">
+<meta property="og:title" content="Learn to build real things with AI">
+<meta property="og:description" content="12 self-paced AI bootcamps, $500 each, no experience needed. Presented by Joe Lucarelli, independent affiliate.">
+<meta property="og:image" content="share.png">
+<link rel="icon" href="icon.png">
+<style>
+:root{--navy:#14243d;--amber:#c98610;--amber2:#e0a028;--off:#f4f1ea;--ink:#1b1f27;--mute:#5b6473;--line:#e2ddd2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;font-size:19px;line-height:1.55;color:var(--ink);background:var(--off)}
+a{color:var(--navy)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+.disc{background:var(--navy);color:#dfe5ee;font-size:15px;padding:9px 0;text-align:center}
+.disc b{color:var(--amber2)}
+header.hero{background:var(--navy);color:#fff;padding:56px 0 64px}
+.hero .kicker{color:var(--amber2);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:15px}
+.hero h1{font-size:clamp(34px,5.4vw,58px);line-height:1.08;margin:12px 0 18px}
+.hero p.lead{font-size:clamp(19px,2.2vw,23px);color:#dfe5ee;max-width:640px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.btn{display:inline-block;background:var(--amber);color:var(--navy);font-weight:800;text-decoration:none;padding:15px 26px;border-radius:12px;font-size:19px;border:0;cursor:pointer}
+.btn:hover{background:var(--amber2)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.btn.small{font-size:16px;padding:10px 16px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+video{width:100%;border-radius:16px;background:#000;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.vnote{font-size:13px;color:#aeb8c7;margin-top:8px}
+section{padding:60px 0}
+section.alt{background:#fff}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15;margin:0 0 10px;color:var(--navy)}
+.sub{color:var(--mute);max-width:760px;margin:0 0 30px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.stat{background:var(--navy);color:#fff;border-radius:16px;padding:24px}
+.stat .n{font-size:46px;font-weight:800;color:var(--amber2);line-height:1}
+.stat .src{font-size:13px;color:#aeb8c7;margin-top:10px}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.story blockquote{margin:0;font-size:24px;line-height:1.4;color:var(--navy);font-weight:700;border-left:6px solid var(--amber);padding-left:20px}
+ul.facts{padding-left:20px;margin:0}
+ul.facts li{margin-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column}
+section.alt .card{background:var(--off)}
+.card .cat{font-size:13px;font-weight:700;color:var(--amber);text-transform:uppercase;letter-spacing:.06em}
+.card h3{margin:6px 0 8px;font-size:22px;color:var(--navy);line-height:1.25}
+.card p{margin:0 0 16px;color:#3b4250;font-size:17px;flex:1}
+.card .row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price{font-size:24px;font-weight:800;color:var(--navy)}
+.compare{width:100%;border-collapse:collapse;background:#fff;font-size:17px}
+.compare th,.compare td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.compare th{background:var(--navy);color:#fff}
+.compare td.us{background:#fff6e3;font-weight:700}
+.co{background:var(--navy);color:#fff;border-radius:20px;padding:36px;display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center}
+.co h2{color:#fff}
+.co p{color:#dfe5ee}
+.co a:not(.btn){color:var(--amber2)}
+.free{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.free a.card{text-decoration:none;color:inherit}
+.ref{background:#fff6e3;border:2px dashed var(--amber);border-radius:16px;padding:24px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.ref code{font-size:22px;font-weight:800;color:var(--navy);background:#fff;padding:8px 14px;border-radius:10px;border:1px solid var(--line)}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+details summary{font-weight:700;color:var(--navy);cursor:pointer;font-size:19px}
+details p{margin:10px 0 0;color:#3b4250}
+footer{background:var(--navy);color:#cfd6e1;padding:36px 0;font-size:15px}
+footer a{color:var(--amber2)}
+@media (max-width:900px){.hero-grid,.story,.co{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.free{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr}}
+@media (max-width:600px){.grid,.free{grid-template-columns:1fr}body{font-size:18px}}
+</style>
+</head>
+<body>
+
+<div class="disc"><b>Disclosure:</b> I'm Joe Lucarelli, an independent affiliate. I earn a commission if you buy through this page. All purchases are made directly with Build With Lombardi.</div>
+
+<header class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="kicker">Build With Lombardi · presented by Joe Lucarelli</div>
+   <h1>Everyone's using AI. Almost nobody has built anything with it.</h1>
+   <p class="lead">12 self-paced bootcamps from Andrew Lombardi, Director of AI at a Texas manufacturer. Each one ends with a real, working project: an app, a website, an assistant, a channel. $500 each. No experience needed.</p>
+   <div class="cta-row">
+    <a class="btn" href="#bootcamps">See all 12 bootcamps</a>
+    <a class="btn ghost" data-call href="#">Talk to Andrew first</a>
+   </div>
+  </div>
+  <div>
+   <video controls playsinline preload="metadata" poster="poster.jpg">
+    <source src="demo-walkthrough-16x9.mp4" type="video/mp4">
+   </video>
+   <div class="vnote">A 50-second look inside. Narration is an AI voice cloned from Andrew's; the music is AI-generated.</div>
+  </div>
+ </div>
+</header>
+
+<section>
+ <div class="wrap">
+  <h2>The gap nobody trained you for</h2>
+  <p class="sub">AI is everywhere at work. Training isn't. That's the gap these bootcamps close.</p>
+  <div class="stats">
+   <div class="stat"><div class="n">89%</div>of workers use AI at work. Only 33% got training from their employer.<div class="src">Study.com survey via eWeek, 2026</div></div>
+   <div class="stat"><div class="n">14%</div>of small businesses have AI in their core operations, though 76% use it.<div class="src">Goldman Sachs 10,000 Small Businesses, 2026</div></div>
+   <div class="stat"><div class="n">21x</div>more likely to qualify a lead you answer in 5 minutes than in 30.<div class="src">MIT / InsideSales lead response study</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="alt">
+ <div class="wrap story">
+  <div>
+   <h2>Who's teaching</h2>
+   <blockquote>"He was scared AI would take his job. So he asked for three weeks to learn it. Now he's the Director of AI."</blockquote>
+  </div>
+  <ul class="facts">
+   <li>Andrew Lombardi is Director of AI at a Texas metal-building manufacturer, where he builds AI apps for each department and runs private AI so company data stays in-house.</li>
+   <li>Bachelor's in computer science; working on a master's in AI and machine learning.</li>
+   <li>Builds and runs his own apps, including Profess, Waybill (beta), Ember and Buck Alert.</li>
+   <li>72,000+ subscribers across his channels.</li>
+   <li>He answers every student message himself.</li>
+  </ul>
+ </div>
+</section>
+
+<section id="bootcamps">
+ <div class="wrap">
+  <h2>Pick what you want to build</h2>
+  <p class="sub">Self-paced, about 20 parts each, with at least 12 months of access and updates. You'll need a computer and a paid AI assistant plan; some tracks list extra costs.</p>
+  <div class="grid" id="tracks"></div>
+ </div>
+</section>
+
+<section class="alt">
+ <div class="wrap">
+  <h2>An honest comparison</h2>
+  <p class="sub">A coding bootcamp is a full-time career program. These are focused, self-paced builds. Different goals, so here's the fair version.</p>
+  <table class="compare">
+   <tr><th></th><th>Typical coding bootcamp</th><th>Build With Lombardi</th></tr>
+   <tr><td><b>Cost</b></td><td>$14,142 average (Course Report)</td><td class="us">$500 per bootcamp</td></tr>
+   <tr><td><b>Time</b></td><td>About 14 weeks, full time</td><td class="us">Self-paced, on your schedule</td></tr>
+   <tr><td><b>Teaches</b></td><td>Coding from scratch</td><td class="us">Using AI to build one real, working thing</td></tr>
+   <tr><td><b>Ends with</b></td><td>A portfolio</td><td class="us">A finished project</td></tr>
+  </table>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="co">
+   <div>
+    <h2>For companies: your team is already using AI. Nobody trained them.</h2>
+    <p>A four-week team bootcamp for up to six people, built around your team's actual work: one live hour a week, a demo day for leadership and a 30-day check-in. There's a private version for firms that can't send client data to a cloud tool. $5,000 per company.</p>
+   </div>
+   <div><a class="btn" data-call href="#">Book a call with Andrew</a><p style="font-size:15px;margin-top:12px">Or email <a data-mail href="#">andrew@buildwithlombardi.com</a> and mention Joe Lucarelli.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="alt">
+ <div class="wrap">
+  <h2>Not ready to buy? Start free.</h2>
+  <p class="sub">Andrew runs these himself.</p>
+  <div class="free">
+   <a class="card" target="_blank" rel="noopener" href="https://build-with-lombardi.kit.com/e78b3773de"><div class="cat">Free</div><h3>Weekly AI newsletter</h3><p>Every Monday.</p></a>
+   <a class="card" target="_blank" rel="noopener" href="https://www.skool.com/a-little-bit-of-everything-ai-9741/about"><div class="cat">Free</div><h3>Skool community</h3><p>A Little Bit of Everything AI.</p></a>
+   <a class="card" target="_blank" rel="noopener" href="https://forms.gle/XCxekA4KDErivBEL7"><div class="cat">Apply</div><h3>Bootcamp scholarship</h3><p>For people who can't afford $500 right now.</p></a>
+   <a class="card" data-call href="#"><div class="cat">Free</div><h3>30-minute call</h3><p>Ask Andrew which bootcamp fits you.</p></a>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="ref">
+   <div style="flex:1;min-width:260px"><h2 style="font-size:28px">One step at checkout</h2><p style="margin:0">Andrew's checkout has a <b>Referred by</b> box. Please type my email there so the sale is credited to me.</p></div>
+   <code id="refmail">jaluca77@gmail.com</code>
+   <button class="btn small" id="copyref">Copy email</button>
+  </div>
+ </div>
+</section>
+
+<section class="alt">
+ <div class="wrap">
+  <h2>Questions</h2>
+  <details><summary>Do I need experience or know how to code?</summary><p>No. The solo bootcamps start from zero. The red-team and paper-trading tracks are more technical.</p></details>
+  <details><summary>Will I make money?</summary><p>Nobody honest can promise that. The bootcamps teach a method and promise no result.</p></details>
+  <details><summary>What else do I need?</summary><p>A computer and a paid AI assistant plan. Some tracks list extra costs, such as Apple's developer program or AI video credits.</p></details>
+  <details><summary>How do I get in after I pay?</summary><p>Andrew adds your email by hand and sends you a link. Login uses a one-time code from noreply@notify.cloudflare.com, so check your spam folder.</p></details>
+  <details><summary>Can I get a refund?</summary><p>Once your access is turned on, the sale is final. If you paid and access isn't on yet, email andrew@buildwithlombardi.com for a full refund. There's no money-back guarantee.</p></details>
+  <details><summary>Is the trading-bot track investment advice?</summary><p>No. It teaches the engineering with paper (fake) money. It isn't investment advice or a profitable strategy.</p></details>
+  <details><summary>Who do I pay?</summary><p>Build With Lombardi, directly, through Andrew's secure Stripe checkout. I never handle payment.</p></details>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <p><b>Joe Lucarelli · Joe Lucarelli Marketing</b> · Philadelphia, PA · <a href="mailto:jaluca77@gmail.com">jaluca77@gmail.com</a></p>
+  <p>This is an independent affiliate page, not Andrew Lombardi's official site. Build With Lombardi's own site is <a href="https://www.buildwithlombardi.com/" target="_blank" rel="noopener">buildwithlombardi.com</a>. I earn a commission on purchases made through this page. Prices and terms are set by Build With Lombardi and may change; the checkout page is final.</p>
+  <p>Privacy: this page sets no cookies and collects no personal data. Buy buttons add a short source code (like "joelucarelli-ig") to the checkout link so the sale can be credited.</p>
+ </div>
+</footer>
+
+<script>
+// Source tracking: social links point here with ?c=ig (fb, tt, yt, x, li, sc, dm, em). Default "web".
+const OK = ["ig","fb","tt","yt","x","li","sc","dm","em","web"];
+const MED = {ig:"instagram",fb:"facebook",tt:"tiktok",yt:"youtube",x:"x",li:"linkedin",sc:"snapchat",dm:"direct",em:"email",web:"website"};
+let c = (new URLSearchParams(location.search).get("c") || "").toLowerCase();
+try { if (OK.includes(c)) sessionStorage.setItem("src", c); else c = sessionStorage.getItem("src") || "web"; } catch(e) { if (!OK.includes(c)) c = "web"; }
+if (!OK.includes(c)) c = "web";
+const REF = "joelucarelli-" + c;
+const CALL = "https://calendly.com/andrew-buildwithlombardi/30min?utm_source=joelucarelli&utm_medium=" + MED[c] + "&utm_campaign=dec-launch";
+const T = [
+ ["Build", "Build and sell an app", "From an idea to a tested app real people use, and how to put it in front of buyers.", 500, "7sY6oHcB08wqfv82wTg7e04"],
+ ["Build", "Websites for local businesses", "Scan a local business's site, show three fixes, and offer a fixed-price rebuild.", 500, "7sY8wP58y6oi5UygnJg7e05"],
+ ["Build", "AI assistants for companies", "An assistant that answers staff questions from the company's own documents.", 500, "5kQ4gz0Si8wqdn01sPg7e06"],
+ ["Automate", "Spreadsheet to command center", "Turn a fragile spreadsheet into forms, a real database and one dashboard.", 500, "00wbJ1asS13Ydn0c7tg7e08"],
+ ["Automate", "AI that answers leads and email", "Replies drafted in minutes, in your voice, and you approve each one.", 500, "5kQ28r7gGcMG1Ei3AXg7e09"],
+ ["Automate", "Your AI second brain", "Notes and files you can actually find months later, and they stay yours.", 500, "aFaeVd6cCfYS3Mq8Vhg7e0a"],
+ ["Create", "YouTube Shorts on autopilot", "The system for ideas, scripts, editing and posting short videos.", 500, "fZucN59oOaEy96Kb3pg7e0b"],
+ ["Create", "Start an AI music channel", "Make AI music the right way, with the rights handled first.", 500, "14AaEXasSfYS1Ei1sPg7e0c"],
+ ["Create", "Build your own bootcamp", "Turn what you know into a paid program of your own.", 500, "28EcN558y5ke4QufjFg7e07"],
+ ["Protect", "Private AI on your own computer", "Run AI locally and lock it down, so client files never leave the room.", 500, "28E14n1WmbIC1Ei9Zlg7e0d"],
+ ["Protect", "Red-team your app with AI", "Attack your own app before someone else does. 24 parts.", 500, "bJe6oH6cC2822Im0oLg7e0e"],
+ ["Experimental", "Build a paper-trading bot", "Learn how trading bots are engineered, using fake money only. Not investment advice.", 250, "3cI14ncB09Au96K0oLg7e0f"],
+];
+const box = document.getElementById("tracks");
+T.forEach(([cat, name, desc, price, code]) => {
+  const d = document.createElement("div"); d.className = "card";
+  d.innerHTML = `<div class="cat">${cat}</div><h3>${name}</h3><p>${desc}</p><div class="row"><span class="price">$${price}</span>` +
+    `<a class="btn small" target="_blank" rel="noopener" href="https://buy.stripe.com/${code}?client_reference_id=${REF}">Get this bootcamp</a></div>`;
+  box.appendChild(d);
+});
+document.querySelectorAll("[data-call]").forEach(a => { a.href = CALL; a.target = "_blank"; a.rel = "noopener"; });
+document.querySelectorAll("[data-mail]").forEach(a => { a.href = "mailto:andrew@buildwithlombardi.com?subject=" + encodeURIComponent("Company bootcamp, referred by Joe Lucarelli"); });
+document.getElementById("copyref").addEventListener("click", async e => {
+  const t = document.getElementById("refmail").textContent;
+  try { await navigator.clipboard.writeText(t); e.target.textContent = "Copied"; } catch(err) { e.target.textContent = t; }
+});
+</script>
+</body>
+</html>
