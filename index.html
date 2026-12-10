@@ -183,14 +183,6 @@ footer{background:#050b16;color:#b6c2d4;padding:36px 0;font-size:15px;border-top
 </section>
 
 <section class="fx b4">
- <div class="wrap"><div class="panel ref">
-  <div style="flex:1;min-width:260px"><h2 style="font-size:30px">One step at checkout</h2><p style="margin:0">Andrew's checkout has a <b>Referred by</b> box. Please type my email there so the sale is credited to me.</p></div>
-  <code id="refmail">jaluca77@gmail.com</code>
-  <button class="btn small" id="copyref">Copy email</button>
- </div></div>
-</section>
-
-<section class="fx b5">
  <div class="wrap">
   <div class="panel" style="margin-bottom:24px"><h2 style="margin:0">Questions</h2></div>
   <details><summary>Do I need experience or know how to code?</summary><p>No. The solo bootcamps start from zero. The red-team and paper-trading tracks are more technical.</p></details>
@@ -219,6 +211,7 @@ let c = (new URLSearchParams(location.search).get("c") || "").toLowerCase();
 try { if (OK.includes(c)) sessionStorage.setItem("src", c); else c = sessionStorage.getItem("src") || "web"; } catch(e) { if (!OK.includes(c)) c = "web"; }
 if (!OK.includes(c)) c = "web";
 const REF = "joelucarelli-" + c;
+const PROMO = ""; // Andrew's promotion code for Joe's buyers, e.g. "JOE"; added to every checkout link when set
 const CALL = "https://calendly.com/andrew-buildwithlombardi/30min?utm_source=joelucarelli&utm_medium=" + MED[c] + "&utm_campaign=dec-launch";
 const T = [
  ["Build", "Build and sell an app", "From an idea to a tested app real people use, and how to put it in front of buyers.", 500, "7sY6oHcB08wqfv82wTg7e04"],
@@ -238,15 +231,11 @@ const box = document.getElementById("tracks");
 T.forEach(([cat, name, desc, price, code]) => {
   const d = document.createElement("div"); d.className = "card";
   d.innerHTML = `<div class="cat">${cat}</div><h3>${name}</h3><p>${desc}</p><div class="row"><span class="price">$${price}</span>` +
-    `<a class="btn small" target="_blank" rel="noopener" href="https://buy.stripe.com/${code}?client_reference_id=${REF}">Get this bootcamp</a></div>`;
+    `<a class="btn small" target="_blank" rel="noopener" href="https://buy.stripe.com/${code}?client_reference_id=${REF}${PROMO ? "&prefilled_promo_code=" + PROMO : ""}">Get this bootcamp</a></div>`;
   box.appendChild(d);
 });
 document.querySelectorAll("[data-call]").forEach(a => { a.href = CALL; a.target = "_blank"; a.rel = "noopener"; });
 document.querySelectorAll("[data-mail]").forEach(a => { a.href = "mailto:andrew@buildwithlombardi.com?subject=" + encodeURIComponent("Company bootcamp, referred by Joe Lucarelli"); });
-document.getElementById("copyref").addEventListener("click", async e => {
-  const t = document.getElementById("refmail").textContent;
-  try { await navigator.clipboard.writeText(t); e.target.textContent = "Copied"; } catch(err) { e.target.textContent = t; }
-});
 </script>
 </body>
 </html>
