@@ -71,6 +71,10 @@ ul.facts li::marker{color:var(--pink)}
 .co p{color:#2c3a50}
 .free{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .free a.card{text-decoration:none;color:inherit}
+.grid.two{grid-template-columns:1fr 1fr}
+.note{margin:18px 0 0;background:rgba(255,255,255,.85);border-radius:12px;padding:12px 16px;font-size:16px;color:#2c3a50;display:inline-block}
+.seemore{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding:20px 28px}
+.seemore a{font-weight:700}
 details{background:rgba(255,255,255,.88);border:1px solid rgba(255,255,255,.95);border-radius:12px;padding:16px 20px;margin-bottom:12px;box-shadow:0 6px 18px rgba(30,70,140,.1)}
 details[open]{border-color:var(--teal)}
 details summary{font-weight:700;color:var(--navy);cursor:pointer;font-size:19px}
@@ -78,7 +82,7 @@ details p{margin:10px 0 0;color:#3b4a60}
 footer{background:var(--navy);color:#d3dbe8;padding:36px 0;font-size:15px}
 footer a{color:#ffc960}
 @media (max-width:900px){.hero-grid,.story,.co{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.free{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr}.fx{padding:60px 0}.panel{padding:24px}}
-@media (max-width:600px){.grid,.free{grid-template-columns:1fr}body{font-size:18px}header.hero{min-height:auto}}
+@media (max-width:600px){.grid,.free,.grid.two{grid-template-columns:1fr}body{font-size:18px}header.hero{min-height:auto}}
 </style>
 </head>
 <body>
@@ -127,8 +131,18 @@ footer a{color:#ffc960}
    <li>Andrew Lombardi is the founder of Build With Lombardi.</li>
    <li>Bachelor's in computer science; working on a master's in AI and machine learning.</li>
    <li>Builds and runs his own apps, including Profess, Waybill (beta), Ember and Buck Alert.</li>
+   <li>Builds iOS apps, web apps, AI agents and automations, working AI-first with Claude and Codex.</li>
+   <li>Runs private AI on his own hardware, so data never has to leave the building.</li>
+   <li>Has worked with people in 7 countries and 13 US states.</li>
    <li>He answers every student message himself.</li>
   </ul>
+ </div>
+ <div class="panel seemore" style="margin-top:20px">
+  <b>See his work:</b>
+  <a target="_blank" rel="noopener" href="https://www.buildwithlombardi.com/">Portfolio</a>
+  <a target="_blank" rel="noopener" href="https://www.buildwithlombardi.com/waybill/">Waybill fleet-tracking demo</a>
+  <a target="_blank" rel="noopener" href="https://www.buildwithlombardi.com/ember/">Ember prototype</a>
+  <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/andrewclombardi/">LinkedIn</a>
  </div></div>
 </section>
 
@@ -166,6 +180,20 @@ footer a{color:#ffc960}
  </div></div>
 </section>
 
+<section class="fx b5">
+ <div class="wrap">
+  <div class="panel" style="margin-bottom:24px">
+   <h2>Own a small business? Andrew can fix or build your website.</h2>
+   <p class="sub" style="margin:0">Done for you, not a course.</p>
+  </div>
+  <div class="grid two">
+   <div class="card"><div class="cat">Free</div><h3>Website scan</h3><p>Andrew reviews your current site and shows you what's costing you customers. If it needs work, the fix is a fixed price, agreed up front.</p><div class="row"><span class="price">$0</span><a class="btn small" target="_blank" rel="noopener" href="https://www.buildwithlombardi.com/#work-with-me">Ask for a scan</a></div></div>
+   <div class="card"><div class="cat">Done for you</div><h3>New website, built and launched</h3><p>A fast, mobile-friendly site built and put online for you, plus two sit-down sessions to fix anything you want changed.</p><div class="row"><span class="price">$500</span><a class="btn small" target="_blank" rel="noopener" href="https://www.buildwithlombardi.com/#work-with-me">Get a website</a></div></div>
+  </div>
+  <p class="note">Both open Andrew's request form. He replies within two business days. Please mention Joe Lucarelli in your message.</p>
+ </div>
+</section>
+
 <section class="fx b6">
  <div class="wrap">
   <div class="panel" style="margin-bottom:24px">
@@ -177,6 +205,10 @@ footer a{color:#ffc960}
    <a class="card" target="_blank" rel="noopener" href="https://www.skool.com/a-little-bit-of-everything-ai-9741/about"><div class="cat">Free</div><h3>Skool community</h3><p>A Little Bit of Everything AI.</p></a>
    <a class="card" target="_blank" rel="noopener" href="https://forms.gle/XCxekA4KDErivBEL7"><div class="cat">Apply</div><h3>Bootcamp scholarship</h3><p>For people who can't afford $500 right now.</p></a>
    <a class="card" data-call href="#"><div class="cat">Free</div><h3>30-minute call</h3><p>Ask Andrew which bootcamp fits you.</p></a>
+   <a class="card" target="_blank" rel="noopener" href="https://www.buildwithlombardi.com/#work-with-me"><div class="cat">Free PDF</div><h3>Small-business website &amp; AI checklist</h3><p>A 13-point website check, 11 questions to ask before hiring a builder, and 5 ways AI can save you time.</p></a>
+   <a class="card" target="_blank" rel="noopener" href="https://www.buildwithlombardi.com/skills/"><div class="cat">For Skool members</div><h3>AI skills pack</h3><p>176 hand-picked skills and tools for Claude and other AI agents, 12 written by Andrew.</p></a>
+   <a class="card" target="_blank" rel="noopener" href="https://www.facebook.com/groups/1179468458371308"><div class="cat">Free</div><h3>AI with Andrew</h3><p>His Facebook group.</p></a>
+   <a class="card" target="_blank" rel="noopener" href="https://www.buildwithlombardi.com/tools/"><div class="cat">Free</div><h3>UI kits Andrew uses</h3><p>Five free design kits for people building websites and apps.</p></a>
   </div>
  </div>
 </section>
